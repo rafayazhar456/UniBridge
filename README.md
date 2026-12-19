@@ -98,7 +98,7 @@ Install Flask using pip:
 pip install flask
 ```
 
-If the project includes a `requirements.txt` file, install all listed
+Project includes a `requirements.txt` file, install all listed
 dependencies instead:
 
 ``` bash
@@ -112,9 +112,6 @@ From the project directory, run the main Flask application file:
 ``` bash
 python app.py
 ```
-
-If your main application file has a different name, replace `app.py`
-with that filename.
 
 ### Step 5: Open the Portal
 
