@@ -132,7 +132,5 @@ Freshman or Senior, and explore the available features.
     resources, study guidance, and campus guidance.
 -   Students can register using the Freshman or Senior role.
 -   PDF resource uploads are limited to a maximum request size of 10 MB.
--   The application is intended for local project demonstration. Before
-    public deployment, the Flask secret key, debug configuration, and
-    deployment settings should be reviewed.
+-   The application is intended for local project demonstration.
 
